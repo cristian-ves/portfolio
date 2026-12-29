@@ -1,5 +1,26 @@
 import { Container } from "@/components/layout/Container";
 
+const experience = [
+    {
+        role: "Freelance Developer",
+        place: "Librería Oskar",
+        period: "Second half of 2026",
+        desc: "Internal inventory system and public book catalog for a bookstore in my city, built with AI agents.",
+    },
+    {
+        role: "Freelance Developer",
+        place: "Facade painting business, Spain",
+        period: "December 2023",
+        desc: "Remote delivery of a website showcasing the client's work, with a contact and quote request form.",
+    },
+    {
+        role: "Senior Customer Service Specialist",
+        place: "TELUS Digital",
+        period: "Sep 2022 – May 2025",
+        desc: "Supported international clients, building a practical understanding of user behavior and UX pain points.",
+    },
+];
+
 export const AboutMe = () => {
     return (
         <Container id="About me" as="article">
@@ -24,20 +45,23 @@ export const AboutMe = () => {
                     <strong className="text-cyan-400 font-semibold">freeCodeCamp</strong> — starting my journey back in 2021.
                 </p>
                 <p>
-                    Professionally, I spent <strong className="text-cyan-400 font-semibold">2.5 years at{" "}
-                    </strong><a href="https://www.telusdigital.com" target="_blank" className="text-purple-400 font-semibold hover:text-purple-300 transition-colors">
-                        TELUS Digital
-                    </a> as a <strong className="text-cyan-400 font-semibold">Senior Customer Service Specialist</strong>, supporting
-                    international clients and developing practical understanding of{" "}
-                    <strong className="text-cyan-400 font-semibold">user behavior and UX pain points</strong> through
-                    real-world application support.
-                </p>
-                <p>
                     I value <strong className="text-cyan-400 font-semibold">continuous learning, teamwork</strong>, and{" "}
                     <strong className="text-cyan-400 font-semibold">clean, maintainable code</strong> — always looking for
                     opportunities to grow and contribute to impactful projects.
                 </p>
             </div>
+            <h3 className="font-semibold text-lg mt-6 mb-3">Experience</h3>
+            <ul className="flex flex-col gap-3">
+                {experience.map(({ role, place, period, desc }) => (
+                    <li key={role + place} className="glass-card p-4 flex flex-col gap-1">
+                        <div className="flex flex-col md:flex-row md:items-baseline md:justify-between gap-1">
+                            <p className="font-semibold text-sm text-cyan-400">{role} · {place}</p>
+                            <p className="text-xs text-white/50">{period}</p>
+                        </div>
+                        <p className="text-white/75 text-sm">{desc}</p>
+                    </li>
+                ))}
+            </ul>
         </Container>
     );
 };
