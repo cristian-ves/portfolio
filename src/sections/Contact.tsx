@@ -8,12 +8,12 @@ import { Container } from "@/components/layout/Container";
 const buttons: ContactButtonProps[] = [
     {
         icon: faCopy,
-        onClick: () => navigator.clipboard.writeText("alejandrovasquezesc@gmail.com"),
-        text: "alejandrovasquezesc@gmail.com",
+        onClick: () => navigator.clipboard.writeText("cvasquez.esc@gmail.com"),
+        text: "cvasquez.esc@gmail.com",
     },
     {
         icon: faEnvelope,
-        href: "mailto:alejandrovasquezesc@gmail.com",
+        href: "mailto:cvasquez.esc@gmail.com",
         text: "Send me an email",
     },
     {

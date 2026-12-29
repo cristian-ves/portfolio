@@ -6,7 +6,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import Image from "next/image";
 
 const socialIcons = [
-    { icon: faEnvelope, href: "mailto:alejandrovasquezesc@gmail.com", text: 'email' },
+    { icon: faEnvelope, href: "mailto:cvasquez.esc@gmail.com", text: 'email' },
     { icon: faFileLines, href: "/cristian-vasquez-cv.pdf", download: true, text: 'cv' },
     { icon: faGithub, href: "https://github.com/cristian-ves", text: 'github' },
     { icon: faLinkedin, href: "https://linkedin.com/in/cristian-vasquez-web-developer", text: 'linkedin' },
@@ -64,9 +64,9 @@ export const Main = () => {
             <div className="flex flex-col md:flex-row gap-4 lg:flex-col lg:col-start-1 lg:place-self-center">
                 <RippleButton
                     className="glass-btn flex items-center gap-1 px-3 py-2 text-sm text-white/90 w-full"
-                    onClick={() => navigator.clipboard.writeText("alejandrovasquezesc@gmail.com")}
+                    onClick={() => navigator.clipboard.writeText("cvasquez.esc@gmail.com")}
                 >
-                    <span className="flex-1 truncate">alejandrovasquezesc@gmail.com</span>
+                    <span className="flex-1 truncate">cvasquez.esc@gmail.com</span>
                     <FontAwesomeIcon icon={faCopy} className="fa-fw text-lg cursor-pointer shrink-0" />
                 </RippleButton>
                 <div className="flex items-center justify-around lg:gap-6">
