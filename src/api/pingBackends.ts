@@ -18,6 +18,14 @@ const PING_TARGETS: PingTarget[] = [
         name: "ecommerce-backend",
         url: "https://ecommerce-backend-f4f3.onrender.com/api/auth/ping",
     },
+    {
+        name: "synchouse-backend",
+        url: "https://redxela.onrender.com/api/meta",
+    },
+    {
+        name: "syshub-backend",
+        url: "https://syshub-backend.onrender.com/api/v1/auth/login",
+    },
 ];
 
 const pingTarget = async ({ name, url }: PingTarget): Promise<void> => {

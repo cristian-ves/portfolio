@@ -1,6 +1,5 @@
 import {
     IconDefinition,
-    faNodeJs,
     faReact,
 } from "@fortawesome/free-brands-svg-icons";
 
@@ -44,6 +43,24 @@ export const portfolioApps: PortfolioAppInterface[] = [
         video: "ecommerce",
     },
     {
+        title: "SyncHouse",
+        src: "synchouse",
+        desc: "Real-time distribution center simulator where Java threads compete for shared resources. Compares three scheduling policies, detects deadlocks with a matrix algorithm, resolves them by rollback or prevents them through global resource ordering, and connects reception and inventory with a bounded buffer. The live state is streamed to the browser over WebSockets.",
+        badges: [
+            { icon: "springboot", text: "Spring Boot" },
+            { icon: faReact, text: "React" },
+            { icon: "typescript", text: "Typescript" },
+            { icon: "socketdotio", text: "WebSockets" },
+            { icon: "java", text: "Java" },
+            { icon: "redux", text: "Redux" },
+        ],
+        github: "https://github.com/cristian-ves/synchouse",
+        deploy: "https://synchouse.netlify.app",
+        featured: true,
+        coldStart: true,
+        video: "synchouse",
+    },
+    {
         title: "Packages app",
         src: "packages",
         desc: "A web system for tracking packages, managing storage, automating logistics and calculating costs, with role-based access for administrators, operators and receptionists.",
@@ -77,22 +94,9 @@ export const portfolioApps: PortfolioAppInterface[] = [
             backend: "https://github.com/cristian-ves/hospital-backend",
         },
         deploy: "https://hospital-emergency-room.netlify.app",
-        featured: true,
+        featured: false,
         coldStart: true,
         video: "hospital",
-    },
-    {
-        title: "Facade painting showcase",
-        src: "manuel-freire",
-        desc: "Production website built for a Madrid-based painter (Spain), showcasing facade and house painting work with a contact and quote request form. Delivered remotely as a freelance project.",
-        badges: [
-            { icon: "next", text: "Next" },
-            { icon: faNodeJs, text: "Node" },
-            { icon: "sass", text: "SASS" },
-        ],
-        github: "https://github.com/cristian-ves/manuel-freire",
-        deploy: "https://google.com",
-        featured: true,
     },
     {
         title: "Typescript compiler",
