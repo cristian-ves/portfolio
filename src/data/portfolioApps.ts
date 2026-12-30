@@ -94,23 +94,6 @@ export const portfolioApps: PortfolioAppInterface[] = [
         video: "ecommerce",
     },
     {
-        title: "Packages app",
-        src: "packages",
-        desc: "A web system for tracking packages, managing storage, automating logistics and calculating costs, with role-based access for administrators, operators and receptionists.",
-        badges: [
-            { icon: faReact, text: "React" },
-            { icon: "go", text: "Go" },
-            { icon: "mysql", text: "MySql" },
-            { icon: "tailwind", text: "Tailwind" },
-        ],
-        github: {
-            frontend: "https://github.com/cristian-ves/paqueteria-frontend",
-            backend: "https://github.com/cristian-ves/paqueteria-backend",
-        },
-        deploy: "https://google.com",
-        featured: false,
-    },
-    {
         title: "Hospital Emergency System",
         src: "hospital",
         desc: "Real-time concurrent hospital emergency simulator built with Spring Boot and React. Features priority-based patient triage, semaphore-controlled resource pools, WebSocket live updates via STOMP/SockJS, and Redux Toolkit for reactive state management. Implements deadlock detection and resolution using Coffman conditions.",
