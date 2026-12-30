@@ -26,6 +26,14 @@ const PING_TARGETS: PingTarget[] = [
         name: "syshub-backend",
         url: "https://syshub-backend.onrender.com/api/v1/auth/login",
     },
+    {
+        name: "trilingua-backend",
+        url: "https://contacto-alien.onrender.com/actuator/health",
+    },
+    {
+        name: "libreria-oskar-backend",
+        url: "https://libreria-oskar.onrender.com/api/health",
+    },
 ];
 
 const pingTarget = async ({ name, url }: PingTarget): Promise<void> => {
