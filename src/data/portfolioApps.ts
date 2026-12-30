@@ -61,6 +61,23 @@ export const portfolioApps: PortfolioAppInterface[] = [
         video: "synchouse",
     },
     {
+        title: "Librería Oskar",
+        src: "libreria-oskar",
+        desc: "Inventory system and public book catalog for a bookstore in Guatemala: ISBN scanning, stock movements, in-store sales, reports and staff roles. A freelance team project built with AI agents; the interface is in Spanish.",
+        badges: [
+            { icon: faReact, text: "React" },
+            { icon: "nodedotjs", text: "Node.js" },
+            { icon: "express", text: "Express" },
+            { icon: "postgresql", text: "PostgreSQL" },
+            { icon: "tailwindcss", text: "Tailwind" },
+        ],
+        github: "https://github.com/cristian-ves/libreria-oskar-system",
+        deploy: "https://libreria-oskar.netlify.app",
+        featured: true,
+        coldStart: true,
+        video: "libreria-oskar",
+    },
+    {
         title: "SysHub",
         src: "syshub",
         desc: "Academic social platform for engineering students: share course projects with attachments, publish articles, vote, comment and save favorites, with role-based access for admins, assistants and students.",
