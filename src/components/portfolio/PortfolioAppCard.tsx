@@ -3,10 +3,10 @@
 import { PortfolioAppInterface } from "@/data";
 import { useVideoModal } from "@/hooks/useVideoModal";
 import { Badge } from "../ui";
-import { GithubButton, LiveSiteButton, CardMedia, VideoModal } from './';
+import { GithubButton, LiveSiteButton, CardMedia, VideoModal, ScreenshotsButton } from './';
 
 export const PortfolioAppCard = ({ app }: { app: PortfolioAppInterface }) => {
-    const { title, src, badges, desc, deploy, github, coldStart } = app;
+    const { title, src, badges, desc, deploy, github, coldStart, screenshots } = app;
     const { modalOpen, isPlaying, videoRef, openModal, closeModal, togglePlay } = useVideoModal();
 
     return (
@@ -29,11 +29,12 @@ export const PortfolioAppCard = ({ app }: { app: PortfolioAppInterface }) => {
                     ))}
                 </div>
 
-                <div className="flex items-start gap-3">
+                <div className="flex flex-wrap items-start gap-3">
                     <GithubButton github={github} />
                     {deploy !== "" && (
                         <LiveSiteButton deploy={deploy} coldStart={coldStart} />
                     )}
+                    {screenshots && <ScreenshotsButton folder={src} screenshots={screenshots} />}
                 </div>
             </div>
 
