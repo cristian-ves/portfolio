@@ -23,7 +23,7 @@ export const NavbarItem = ({
             className={`fa-fw text-2xl transition-all duration-300 ${isActive ? "text-cyan-950" : "text-black/70"
                 }`}
         />
-        <p className={`text-[11px] md:text-xs transition-all duration-300 ${isActive ? "text-cyan-950" : "text-black/70"
+        <p className={`whitespace-nowrap text-[11px] md:text-xs transition-all duration-300 ${isActive ? "text-cyan-950" : "text-black/70"
             }`}>
             {text}
         </p>
