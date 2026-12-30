@@ -8,6 +8,11 @@ export interface BadgeInterface {
     text: string;
 }
 
+export interface ScreenshotInterface {
+    file: string;
+    caption: string;
+}
+
 export interface PortfolioAppInterface {
     title: string;
     src: string;
@@ -18,13 +23,14 @@ export interface PortfolioAppInterface {
     featured: boolean;
     coldStart?: boolean;
     video?: string;
+    screenshots?: ScreenshotInterface[];
 }
 
 export const portfolioApps: PortfolioAppInterface[] = [
     {
         title: "Librería Oskar",
         src: "libreria-oskar",
-        desc: "Inventory system and public book catalog for a bookstore in Guatemala: ISBN scanning, stock movements, in-store sales, reports and staff roles. A freelance team project built with AI agents; the interface is in Spanish.",
+        desc: "Inventory system and public book catalog for a bookstore in Guatemala: ISBN scanning, stock movements, in-store sales, reports and staff roles. Employees register books, receive stock and sell; administrators also manage prices, users, branches and reports. A freelance team project built with AI agents; the interface is in Spanish.",
         badges: [
             { icon: faReact, text: "React" },
             { icon: faNodeJs, text: "Node.js" },
@@ -35,6 +41,19 @@ export const portfolioApps: PortfolioAppInterface[] = [
         featured: true,
         coldStart: true,
         video: "libreria-oskar",
+        screenshots: [
+            { file: "public-catalog.jpg", caption: "Public: book catalog with search, categories, stock and price" },
+            { file: "employee-menu.jpg", caption: "Employee: menu limited to registering, inventory and sales" },
+            { file: "employee-register.jpg", caption: "Employee: ISBN lookup and stock intake" },
+            { file: "employee-new-sale.jpg", caption: "Employee: in-store sale with several books and payment method" },
+            { file: "admin-menu.jpg", caption: "Admin: same menu plus the administration section" },
+            { file: "admin-inventory.jpg", caption: "Admin: inventory with low-stock alerts, exits, adjustments and movement history" },
+            { file: "admin-sales.jpg", caption: "Admin: sales history with seller, method and status" },
+            { file: "admin-reports.jpg", caption: "Admin: daily cash summary with Excel and PDF export" },
+            { file: "admin-books.jpg", caption: "Admin: edit and deactivate books" },
+            { file: "admin-users.jpg", caption: "Admin: user accounts and roles" },
+            { file: "admin-branches.jpg", caption: "Admin: branches and warehouses" },
+        ],
     },
     {
         title: "SysHub",
@@ -129,5 +148,11 @@ export const portfolioApps: PortfolioAppInterface[] = [
         featured: false,
         coldStart: true,
         video: "trilingua",
+        screenshots: [
+            { file: "run.jpg", caption: "Compile and run a program written in all three languages" },
+            { file: "errors.jpg", caption: "Semantic errors with their line and column" },
+            { file: "quadruples.jpg", caption: "Generated intermediate code (quadruples)" },
+            { file: "assembly.jpg", caption: "Generated RISC-V 64-bit assembly" },
+        ],
     },
 ];
