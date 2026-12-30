@@ -7,7 +7,7 @@ import {
     faLinux,
     faReact,
 } from "@fortawesome/free-brands-svg-icons";
-import { faRotate } from "@fortawesome/free-solid-svg-icons";
+import { faBolt, faRobot, faRotate } from "@fortawesome/free-solid-svg-icons";
 
 export const frontendIcons = [
     { icon: faReact, text: "React" },
@@ -25,6 +25,7 @@ export const backendIcons = [
     { icon: "springboot", text: "Spring Boot" },
     { icon: "socketdotio", text: "WebSockets" },
     { icon: "postgresql", text: "PostgreSQL" },
+    { icon: faBolt, text: "Event-Driven Architecture" },
 ];
 
 export const toolsIcons = [
@@ -34,4 +35,5 @@ export const toolsIcons = [
     { icon: faFigma, text: "Figma" },
     { icon: faLinux, text: "Linux" },
     { icon: faRotate, text: "Scrum / Agile" },
+    { icon: faRobot, text: "Claude Code" },
 ];

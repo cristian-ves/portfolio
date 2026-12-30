@@ -1,18 +1,19 @@
 "use client";
 import { faCopy, faEnvelope, faFileLines } from "@fortawesome/free-solid-svg-icons";
 import { faGithub, faLinkedin } from "@fortawesome/free-brands-svg-icons";
-import { ContactButton, ContactButtonProps } from "../components/ContactButton";
-import { Container } from "@/components/Container";
+
+import { ContactButton, ContactButtonProps } from "../components/ui/ContactButton";
+import { Container } from "@/components/layout/Container";
 
 const buttons: ContactButtonProps[] = [
     {
         icon: faCopy,
-        onClick: () => navigator.clipboard.writeText("alejandrovasquezesc@gmail.com"),
-        text: "alejandrovasquezesc@gmail.com",
+        onClick: () => navigator.clipboard.writeText("cvasquez.esc@gmail.com"),
+        text: "cvasquez.esc@gmail.com",
     },
     {
         icon: faEnvelope,
-        href: "mailto:alejandrovasquezesc@gmail.com",
+        href: "mailto:cvasquez.esc@gmail.com",
         text: "Send me an email",
     },
     {
