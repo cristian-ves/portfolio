@@ -9,7 +9,7 @@ export const Certifications = () => {
         <Container id="Certifications">
             <h2 className="section-title">Certifications</h2>
             <p className="text-sm text-white/60">
-                My full name is Cristian Alejandro Vásquez Escobar; some certificates show only part of it.
+                My full name is <span className="font-semibold text-cyan-400">Cristian Alejandro Vásquez Escobar</span>; some certificates show only part of it.
             </p>
             <ul className="grid grid-cols-1 md:grid-cols-2 gap-4 w-full">
                 {certifications.map(({ title, issuer, date, image, icon, href }) => (
