@@ -1,6 +1,6 @@
 import {
     IconDefinition,
-    faReact,
+    faDocker, faNodeJs, faReact,
 } from "@fortawesome/free-brands-svg-icons";
 
 export interface BadgeInterface {
@@ -66,10 +66,8 @@ export const portfolioApps: PortfolioAppInterface[] = [
         desc: "Inventory system and public book catalog for a bookstore in Guatemala: ISBN scanning, stock movements, in-store sales, reports and staff roles. A freelance team project built with AI agents; the interface is in Spanish.",
         badges: [
             { icon: faReact, text: "React" },
-            { icon: "nodedotjs", text: "Node.js" },
-            { icon: "express", text: "Express" },
+            { icon: faNodeJs, text: "Node.js" },
             { icon: "postgresql", text: "PostgreSQL" },
-            { icon: "tailwindcss", text: "Tailwind" },
         ],
         github: "https://github.com/cristian-ves/libreria-oskar-system",
         deploy: "https://libreria-oskar.netlify.app",
@@ -141,7 +139,7 @@ export const portfolioApps: PortfolioAppInterface[] = [
             { icon: "springboot", text: "Spring Boot" },
             { icon: faReact, text: "React" },
             { icon: "java", text: "Java" },
-            { icon: "docker", text: "Docker" },
+            { icon: faDocker, text: "Docker" },
         ],
         github: "https://github.com/cristian-ves/trilingua",
         deploy: "https://trilingua.netlify.app",
